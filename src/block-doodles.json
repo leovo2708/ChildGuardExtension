@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "google.com/logos/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "image",
+        "script",
+        "xmlhttprequest"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "google.com/doodles/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "image",
+        "script",
+        "xmlhttprequest"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/doodles/",
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "image",
+        "script",
+        "xmlhttprequest"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1 @@
+tar -acvf extension.zip --exclude=_metadata -C src *
